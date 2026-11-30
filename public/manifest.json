@@ -1,0 +1,18 @@
+{
+  "name": "Hexa-Forge: Tactile Run",
+  "short_name": "Hexa-Forge",
+  "description": "Hybrid-Casual Arcane Forge Hex Puzzle & Physics Crusher",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0B0E17",
+  "theme_color": "#0B0E17",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
